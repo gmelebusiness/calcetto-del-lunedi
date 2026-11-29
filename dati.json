@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-11-28T14:37:35.192Z",
+ "updatedAt": "2026-11-29T18:59:13.268Z",
  "title": "Sondaggio automatico - Lunedì prossimo",
  "field": 7,
  "keepers": true,
@@ -124,10 +124,6 @@
     "at": "2026-11-24T12:28:43.570Z"
    },
    {
-    "name": "Emanuele",
-    "at": "2026-11-24T12:29:15.579Z"
-   },
-   {
     "name": "Pierangelo Con.",
     "at": "2026-11-24T12:29:48.913Z"
    },
@@ -146,15 +142,15 @@
    {
     "name": "Checco Cap.",
     "at": "2026-11-24T13:05:33.996Z"
+   },
+   {
+    "name": "Eduardo Vir.",
+    "at": "2026-11-24T13:11:52.379Z"
    }
   ],
   "missing": 0
  },
  "riserve": [
-  {
-   "name": "Eduardo Vir.",
-   "at": "2026-11-24T13:11:52.379Z"
-  },
   {
    "name": "Giordano Tau.",
    "at": "2026-11-24T13:19:42.640Z"
