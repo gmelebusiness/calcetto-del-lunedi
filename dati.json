@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-11-30T08:42:13.389Z",
+ "updatedAt": "2026-11-30T09:12:36.144Z",
  "title": "Sondaggio automatico - Lunedì prossimo",
  "field": 7,
  "keepers": true,
@@ -144,18 +144,13 @@
     "at": "2026-11-24T13:19:42.640Z"
    },
    {
-    "name": "Gabri",
-    "at": "2026-11-24T15:37:31.850Z"
+    "name": "Perroncino",
+    "at": "2026-11-28T14:37:33.435Z"
    }
   ],
   "missing": 0
  },
- "riserve": [
-  {
-   "name": "Perroncino",
-   "at": "2026-11-28T14:37:33.435Z"
-  }
- ],
+ "riserve": [],
  "missing": 0,
  "lineupAt": "2026-11-30T08:00:00.000Z",
  "lineupSentAt": "2026-11-30T08:32:44.912Z",
