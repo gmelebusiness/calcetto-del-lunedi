@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-11-30T08:32:46.331Z",
+ "updatedAt": "2026-11-30T08:42:17.074Z",
  "title": "Sondaggio automatico - Lunedì prossimo",
  "field": 7,
  "keepers": true,
@@ -128,10 +128,6 @@
     "at": "2026-11-24T12:32:05.952Z"
    },
    {
-    "name": "Nicoló",
-    "at": "2026-11-24T12:41:44.163Z"
-   },
-   {
     "name": "Stefano Vit.",
     "at": "2026-11-24T13:05:08.910Z"
    },
@@ -146,15 +142,15 @@
    {
     "name": "Giordano Tau.",
     "at": "2026-11-24T13:19:42.640Z"
+   },
+   {
+    "name": "Gabri",
+    "at": "2026-11-24T15:37:31.850Z"
    }
   ],
   "missing": 0
  },
  "riserve": [
-  {
-   "name": "Gabri",
-   "at": "2026-11-24T15:37:31.850Z"
-  },
   {
    "name": "Perroncino",
    "at": "2026-11-28T14:37:33.435Z"
