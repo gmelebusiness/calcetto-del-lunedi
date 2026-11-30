@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-11-30T08:00:29.828Z",
+ "updatedAt": "2026-11-30T08:32:45.631Z",
  "title": "Sondaggio automatico - Lunedì prossimo",
  "field": 7,
  "keepers": true,
@@ -162,7 +162,7 @@
  ],
  "missing": 0,
  "lineupAt": "2026-11-30T08:00:00.000Z",
- "lineupSentAt": "2026-11-30T08:00:29.033Z",
+ "lineupSentAt": "2026-11-30T08:32:44.912Z",
  "startsAt": "2026-11-30T20:00:00.000Z",
  "teams": null
 }
