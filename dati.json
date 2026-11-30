@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-11-30T06:51:20.447Z",
+ "updatedAt": "2026-11-30T08:00:30.542Z",
  "title": "Sondaggio automatico - Lunedì prossimo",
  "field": 7,
  "keepers": true,
@@ -51,7 +51,7 @@
  ],
  "week": "2026-11-30",
  "label": "lunedì 30 novembre",
- "status": "provvisoria",
+ "status": "definitiva",
  "convocati": [
   {
    "name": "Graziano Ven.",
@@ -162,7 +162,7 @@
  ],
  "missing": 0,
  "lineupAt": "2026-11-30T08:00:00.000Z",
- "lineupSentAt": null,
+ "lineupSentAt": "2026-11-30T08:00:29.033Z",
  "startsAt": "2026-11-30T20:00:00.000Z",
  "teams": null
 }
