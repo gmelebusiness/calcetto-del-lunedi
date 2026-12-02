@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-01T17:35:13.252Z",
+ "updatedAt": "2026-12-02T02:32:29.938Z",
  "title": "Sondaggio automatico - Lunedì prossimo",
  "field": 7,
  "keepers": true,
@@ -52,7 +52,56 @@
  "week": "2026-12-07",
  "label": "lunedì 7 dicembre",
  "status": "provvisoria",
- "convocati": [],
+ "convocati": [
+  {
+   "name": "Davide",
+   "at": "2026-12-01T17:28:58.920Z"
+  },
+  {
+   "name": "Pieroconte29",
+   "at": "2026-12-01T17:28:59.809Z"
+  },
+  {
+   "name": "francesco Cap.",
+   "at": "2026-12-01T17:29:00.990Z"
+  },
+  {
+   "name": "Alessandro⛰️",
+   "at": "2026-12-01T17:29:03.228Z"
+  },
+  {
+   "name": "Graziano Ven.",
+   "at": "2026-12-01T17:29:04.600Z"
+  },
+  {
+   "name": "Stefano Pre.",
+   "at": "2026-12-01T17:29:04.680Z"
+  },
+  {
+   "name": "Simone Mor.",
+   "at": "2026-12-01T17:29:04.773Z"
+  },
+  {
+   "name": "Riccardo Lit.",
+   "at": "2026-12-01T17:29:06.809Z"
+  },
+  {
+   "name": "Andrea",
+   "at": "2026-12-01T17:29:08.786Z"
+  },
+  {
+   "name": "Emanuele Mar.",
+   "at": "2026-12-01T17:29:10.780Z"
+  },
+  {
+   "name": "Gabriele",
+   "at": "2026-12-01T17:29:10.804Z"
+  },
+  {
+   "name": "Pierfra Cai.",
+   "at": "2026-12-01T17:30:32.388Z"
+  }
+ ],
  "second": {
   "field": 6,
   "keepers": true,
@@ -61,7 +110,7 @@
   "missing": 10
  },
  "riserve": [],
- "missing": 12,
+ "missing": 0,
  "lineupAt": "2026-12-07T08:00:00.000Z",
  "lineupSentAt": null,
  "startsAt": "2026-12-07T20:00:00.000Z",
