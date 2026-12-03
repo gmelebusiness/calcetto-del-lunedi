@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-03T02:52:13.438Z",
+ "updatedAt": "2026-12-03T11:15:31.024Z",
  "title": "Sondaggio automatico - Lunedì prossimo",
  "field": 7,
  "keepers": true,
@@ -51,14 +51,32 @@
  ],
  "portieri": {
   "needed": 2,
-  "convocati": [],
+  "convocati": [
+   {
+    "name": "Gab Del.",
+    "at": "2026-12-03T11:15:30.707Z"
+   },
+   {
+    "name": "Enrico Cen.",
+    "at": "2026-12-03T11:15:30.707Z"
+   }
+  ],
   "second": {
    "needed": 2,
-   "convocati": [],
-   "missing": 2
+   "convocati": [
+    {
+     "name": "Marcolino",
+     "at": "2026-12-03T11:15:30.707Z"
+    },
+    {
+     "name": "Mr. Ste",
+     "at": "2026-12-03T11:15:30.707Z"
+    }
+   ],
+   "missing": 0
   },
   "riserve": [],
-  "missing": 2
+  "missing": 0
  },
  "week": "2026-12-07",
  "label": "lunedì 7 dicembre",
