@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-03T02:03:09.648Z",
+ "updatedAt": "2026-12-03T02:39:38.773Z",
  "title": "Sondaggio automatico - Lunedì prossimo",
  "field": 7,
  "keepers": true,
@@ -49,6 +49,7 @@
    ]
   }
  ],
+ "portieri": null,
  "week": "2026-12-07",
  "label": "lunedì 7 dicembre",
  "status": "provvisoria",
