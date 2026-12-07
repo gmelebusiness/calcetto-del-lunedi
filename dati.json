@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-07T11:48:09.495Z",
+ "updatedAt": "2026-12-07T23:00:06.838Z",
  "title": "Sondaggio automatico - Lunedì prossimo",
  "field": 7,
  "keepers": true,
@@ -49,128 +49,22 @@
    ]
   }
  ],
- "portieri": {
-  "needed": 2,
-  "convocati": [
-   {
-    "name": "Gab Del.",
-    "at": "2026-12-07T11:48:08.476Z"
-   },
-   {
-    "name": "Enrico Cen.",
-    "at": "2026-12-07T11:48:08.476Z"
-   }
-  ],
-  "second": {
-   "needed": 2,
-   "convocati": [
-    {
-     "name": "Marcolino",
-     "at": "2026-12-07T11:48:08.476Z"
-    },
-    {
-     "name": "Mr. Ste",
-     "at": "2026-12-07T11:48:08.476Z"
-    }
-   ],
-   "missing": 0
-  },
-  "riserve": [],
-  "missing": 0
- },
- "week": "2026-12-07",
- "label": "lunedì 7 dicembre",
- "status": "definitiva",
- "convocati": [
-  {
-   "name": "Stefano Pre.",
-   "at": "2026-12-01T17:29:04.680Z"
-  },
-  {
-   "name": "Andrea Ros.",
-   "at": "2026-12-07T11:48:08.476Z"
-  },
-  {
-   "name": "Giulio Mel.",
-   "at": "2026-12-07T11:48:08.476Z"
-  },
-  {
-   "name": "Emanuele Mar.",
-   "at": "2026-12-01T17:29:10.780Z"
-  },
-  {
-   "name": "Simone Mor.",
-   "at": "2026-12-01T17:29:04.773Z"
-  },
-  {
-   "name": "Riccardo Lit.",
-   "at": "2026-12-01T17:29:06.809Z"
-  },
-  {
-   "name": "Carlo Cam.",
-   "at": "2026-12-07T11:48:08.476Z"
-  },
-  {
-   "name": "Riccardo De D.",
-   "at": "2026-12-07T11:48:08.476Z"
-  },
-  {
-   "name": "Lopo2",
-   "at": "2026-12-07T11:48:08.476Z"
-  },
-  {
-   "name": "Nicoló",
-   "at": "2026-12-07T11:48:08.476Z"
-  },
-  {
-   "name": "Piero",
-   "at": "2026-12-07T11:48:08.476Z"
-  },
-  {
-   "name": "Alessandro",
-   "at": "2026-12-01T17:29:03.228Z"
-  }
- ],
+ "portieri": null,
+ "week": null,
+ "label": null,
+ "status": "nessuna",
+ "convocati": [],
  "second": {
   "field": 6,
   "keepers": true,
   "needed": 10,
-  "convocati": [
-   {
-    "name": "Carico",
-    "at": "2026-12-07T11:48:08.476Z"
-   },
-   {
-    "name": "Gabriele Dor.",
-    "at": "2026-12-07T11:48:08.476Z"
-   },
-   {
-    "name": "Stefano Vit.",
-    "at": "2026-12-07T11:48:08.476Z"
-   },
-   {
-    "name": "Emanuele",
-    "at": "2026-12-07T11:48:08.476Z"
-   },
-   {
-    "name": "Gabriele Per.",
-    "at": "2026-12-07T11:48:08.476Z"
-   },
-   {
-    "name": "Checco Cap.",
-    "at": "2026-12-07T11:48:08.476Z"
-   },
-   {
-    "name": "Pierangelo Con.",
-    "at": "2026-12-07T11:48:08.476Z"
-   }
-  ],
-  "missing": 3
+  "convocati": [],
+  "missing": 0
  },
  "riserve": [],
  "missing": 0,
- "lineupAt": "2026-12-07T08:00:00.000Z",
- "lineupSentAt": "2026-12-07T11:48:08.476Z",
- "startsAt": "2026-12-07T20:00:00.000Z",
+ "lineupAt": null,
+ "lineupSentAt": null,
+ "startsAt": null,
  "teams": null
 }
