@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-08T12:33:33.331Z",
+ "updatedAt": "2026-12-08T12:36:11.235Z",
  "title": "Sondaggio automatico - Lunedì prossimo",
  "field": 7,
  "keepers": true,
@@ -179,6 +179,10 @@
   {
    "name": "Emanuele Mar.",
    "at": "2026-12-08T12:33:19.655Z"
+  },
+  {
+   "name": "Gabriele",
+   "at": "2026-12-08T12:36:07.614Z"
   }
  ],
  "missing": 0,
