@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-08T12:28:27.406Z",
+ "updatedAt": "2026-12-08T12:28:59.044Z",
  "title": "Sondaggio automatico - Lunedì prossimo",
  "field": 7,
  "keepers": true,
@@ -111,9 +111,13 @@
    {
     "name": "Simone De g.",
     "at": "2026-12-08T12:28:20.257Z"
+   },
+   {
+    "name": "Riccardo Pal.",
+    "at": "2026-12-08T12:28:53.623Z"
    }
   ],
-  "missing": 9
+  "missing": 8
  },
  "riserve": [],
  "missing": 0,
