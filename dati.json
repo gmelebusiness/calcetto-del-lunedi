@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-08T12:41:51.747Z",
+ "updatedAt": "2026-12-08T12:48:24.681Z",
  "title": "Sondaggio automatico - Lunedì prossimo",
  "field": 7,
  "keepers": true,
@@ -67,9 +67,13 @@
     {
      "name": "Enrikk⚡️",
      "at": "2026-12-08T12:29:40.654Z"
+    },
+    {
+     "name": "mrste",
+     "at": "2026-12-08T12:48:20.352Z"
     }
    ],
-   "missing": 1
+   "missing": 0
   },
   "riserve": [],
   "missing": 0
