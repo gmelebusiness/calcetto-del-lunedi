@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-08T12:32:45.822Z",
+ "updatedAt": "2026-12-08T12:33:33.331Z",
  "title": "Sondaggio automatico - Lunedì prossimo",
  "field": 7,
  "keepers": true,
@@ -175,7 +175,12 @@
   ],
   "missing": 0
  },
- "riserve": [],
+ "riserve": [
+  {
+   "name": "Emanuele Mar.",
+   "at": "2026-12-08T12:33:19.655Z"
+  }
+ ],
  "missing": 0,
  "lineupAt": "2026-12-14T08:00:00.000Z",
  "lineupSentAt": null,
