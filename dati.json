@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-08T12:52:25.936Z",
+ "updatedAt": "2026-12-08T13:42:19.940Z",
  "title": "Sondaggio automatico - Lunedì prossimo",
  "field": 7,
  "keepers": true,
@@ -191,6 +191,10 @@
   {
    "name": "Carlo Cam.",
    "at": "2026-12-08T12:41:47.581Z"
+  },
+  {
+   "name": "SBR_Impianti",
+   "at": "2026-12-08T13:42:18.009Z"
   }
  ],
  "missing": 0,
