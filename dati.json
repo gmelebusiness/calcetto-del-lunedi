@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-08T12:29:18.665Z",
+ "updatedAt": "2026-12-08T12:29:32.646Z",
  "title": "Sondaggio automatico - Lunedì prossimo",
  "field": 7,
  "keepers": true,
@@ -154,9 +154,13 @@
    {
     "name": "Lele",
     "at": "2026-12-08T12:29:18.738Z"
+   },
+   {
+    "name": "Pieroconte29",
+    "at": "2026-12-08T12:29:27.491Z"
    }
   ],
-  "missing": 3
+  "missing": 2
  },
  "riserve": [],
  "missing": 0,
