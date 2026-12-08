@@ -1,12 +1,12 @@
 {
  "version": 1,
- "updatedAt": "2026-12-08T11:44:15.578Z",
+ "updatedAt": "2026-12-08T12:28:10.247Z",
  "title": "Sondaggio automatico - Lunedì prossimo",
  "field": 7,
  "keepers": true,
  "needed": 12,
- "nextPollAt": "2026-12-08T12:28:00.000Z",
- "nextWeek": "2026-12-14",
+ "nextPollAt": "2026-12-15T12:28:00.000Z",
+ "nextWeek": "2026-12-21",
  "gameTime": "21:00",
  "results": [
   {
@@ -50,21 +50,34 @@
   }
  ],
  "portieri": null,
- "week": null,
- "label": null,
- "status": "nessuna",
- "convocati": [],
+ "week": "2026-12-14",
+ "label": "lunedì 14 dicembre",
+ "status": "provvisoria",
+ "convocati": [
+  {
+   "name": "Stefano Pre.",
+   "at": "2026-12-08T12:28:09.375Z"
+  },
+  {
+   "name": "Lopo",
+   "at": "2026-12-08T12:28:09.544Z"
+  },
+  {
+   "name": "Giulio Mel.",
+   "at": "2026-12-08T12:28:09.912Z"
+  }
+ ],
  "second": {
   "field": 6,
   "keepers": true,
   "needed": 10,
   "convocati": [],
-  "missing": 0
+  "missing": 10
  },
  "riserve": [],
- "missing": 0,
- "lineupAt": null,
+ "missing": 9,
+ "lineupAt": "2026-12-14T08:00:00.000Z",
  "lineupSentAt": null,
- "startsAt": null,
+ "startsAt": "2026-12-14T20:00:00.000Z",
  "teams": null
 }
