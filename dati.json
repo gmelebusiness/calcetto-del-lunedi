@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-08T12:29:12.841Z",
+ "updatedAt": "2026-12-08T12:29:18.665Z",
  "title": "Sondaggio automatico - Lunedì prossimo",
  "field": 7,
  "keepers": true,
@@ -55,6 +55,10 @@
    {
     "name": "Gabriele Del.",
     "at": "2026-12-08T12:29:09.242Z"
+   },
+   {
+    "name": "Marcolinoildj😋",
+    "at": "2026-12-08T12:29:15.278Z"
    }
   ],
   "second": {
@@ -63,7 +67,7 @@
    "missing": 2
   },
   "riserve": [],
-  "missing": 1
+  "missing": 0
  },
  "week": "2026-12-14",
  "label": "lunedì 14 dicembre",
@@ -142,9 +146,17 @@
    {
     "name": "Davide",
     "at": "2026-12-08T12:29:11.407Z"
+   },
+   {
+    "name": "Emanuele",
+    "at": "2026-12-08T12:29:14.235Z"
+   },
+   {
+    "name": "Lele",
+    "at": "2026-12-08T12:29:18.738Z"
    }
   ],
-  "missing": 5
+  "missing": 3
  },
  "riserve": [],
  "missing": 0,
