@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-08T12:29:32.646Z",
+ "updatedAt": "2026-12-08T12:29:46.461Z",
  "title": "Sondaggio automatico - Lunedì prossimo",
  "field": 7,
  "keepers": true,
@@ -63,8 +63,13 @@
   ],
   "second": {
    "needed": 2,
-   "convocati": [],
-   "missing": 2
+   "convocati": [
+    {
+     "name": "Enrikk⚡️",
+     "at": "2026-12-08T12:29:40.654Z"
+    }
+   ],
+   "missing": 1
   },
   "riserve": [],
   "missing": 0
@@ -158,9 +163,13 @@
    {
     "name": "Pieroconte29",
     "at": "2026-12-08T12:29:27.491Z"
+   },
+   {
+    "name": "francesco Ant.",
+    "at": "2026-12-08T12:29:34.764Z"
    }
   ],
-  "missing": 2
+  "missing": 1
  },
  "riserve": [],
  "missing": 0,
