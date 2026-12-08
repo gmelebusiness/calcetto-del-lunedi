@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-08T12:28:10.247Z",
+ "updatedAt": "2026-12-08T12:34:15.355Z",
  "title": "Sondaggio automatico - Lunedì prossimo",
  "field": 7,
  "keepers": true,
@@ -49,7 +49,31 @@
    ]
   }
  ],
- "portieri": null,
+ "portieri": {
+  "needed": 2,
+  "convocati": [
+   {
+    "name": "Gabriele Del.",
+    "at": "2026-12-08T12:29:09.242Z"
+   },
+   {
+    "name": "Marcolinoildj😋",
+    "at": "2026-12-08T12:29:15.278Z"
+   }
+  ],
+  "second": {
+   "needed": 2,
+   "convocati": [
+    {
+     "name": "Enrikk⚡️",
+     "at": "2026-12-08T12:29:40.654Z"
+    }
+   ],
+   "missing": 1
+  },
+  "riserve": [],
+  "missing": 0
+ },
  "week": "2026-12-14",
  "label": "lunedì 14 dicembre",
  "status": "provvisoria",
@@ -63,19 +87,101 @@
    "at": "2026-12-08T12:28:09.544Z"
   },
   {
+   "name": "D📧DO",
+   "at": "2026-12-08T12:28:09.854Z"
+  },
+  {
    "name": "Giulio Mel.",
    "at": "2026-12-08T12:28:09.912Z"
+  },
+  {
+   "name": "Federico",
+   "at": "2026-12-08T12:28:09.979Z"
+  },
+  {
+   "name": "Pierfra Cai.",
+   "at": "2026-12-08T12:28:10.259Z"
+  },
+  {
+   "name": "Graziano Ven.",
+   "at": "2026-12-08T12:28:10.577Z"
+  },
+  {
+   "name": "Gabri",
+   "at": "2026-12-08T12:28:12.782Z"
+  },
+  {
+   "name": "Riccardo Lit.",
+   "at": "2026-12-08T12:28:12.953Z"
+  },
+  {
+   "name": "Nicoló",
+   "at": "2026-12-08T12:28:16.013Z"
+  },
+  {
+   "name": "Emanuele🫨",
+   "at": "2026-12-08T12:28:16.324Z"
+  },
+  {
+   "name": "Speedy",
+   "at": "2026-12-08T12:28:17.677Z"
   }
  ],
  "second": {
   "field": 6,
   "keepers": true,
   "needed": 10,
-  "convocati": [],
-  "missing": 10
+  "convocati": [
+   {
+    "name": "Simone De g.",
+    "at": "2026-12-08T12:28:20.257Z"
+   },
+   {
+    "name": "Riccardo Pal.",
+    "at": "2026-12-08T12:28:53.623Z"
+   },
+   {
+    "name": "francesco Cap.",
+    "at": "2026-12-08T12:29:00.104Z"
+   },
+   {
+    "name": "Riccardo Pan.",
+    "at": "2026-12-08T12:29:06.103Z"
+   },
+   {
+    "name": "Davide",
+    "at": "2026-12-08T12:29:11.407Z"
+   },
+   {
+    "name": "Emanuele",
+    "at": "2026-12-08T12:29:14.235Z"
+   },
+   {
+    "name": "Lele",
+    "at": "2026-12-08T12:29:18.738Z"
+   },
+   {
+    "name": "Pieroconte29",
+    "at": "2026-12-08T12:29:27.491Z"
+   },
+   {
+    "name": "francesco Ant.",
+    "at": "2026-12-08T12:29:34.764Z"
+   },
+   {
+    "name": "Stefano",
+    "at": "2026-12-08T12:32:42.364Z"
+   }
+  ],
+  "missing": 0
  },
- "riserve": [],
- "missing": 9,
+ "riserve": [
+  {
+   "name": "Emanuele Mar.",
+   "at": "2026-12-08T12:33:19.655Z"
+  }
+ ],
+ "missing": 0,
  "lineupAt": "2026-12-14T08:00:00.000Z",
  "lineupSentAt": null,
  "startsAt": "2026-12-14T20:00:00.000Z",
