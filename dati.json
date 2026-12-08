@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-08T12:28:13.410Z",
+ "updatedAt": "2026-12-08T12:28:17.983Z",
  "title": "Sondaggio automatico - Lunedì prossimo",
  "field": 7,
  "keepers": true,
@@ -85,6 +85,18 @@
   {
    "name": "Gabri",
    "at": "2026-12-08T12:28:12.782Z"
+  },
+  {
+   "name": "Riccardo Lit.",
+   "at": "2026-12-08T12:28:12.953Z"
+  },
+  {
+   "name": "Nicoló",
+   "at": "2026-12-08T12:28:16.013Z"
+  },
+  {
+   "name": "Emanuele🫨",
+   "at": "2026-12-08T12:28:16.324Z"
   }
  ],
  "second": {
@@ -95,7 +107,7 @@
   "missing": 10
  },
  "riserve": [],
- "missing": 4,
+ "missing": 1,
  "lineupAt": "2026-12-14T08:00:00.000Z",
  "lineupSentAt": null,
  "startsAt": "2026-12-14T20:00:00.000Z",
