@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-09T14:12:30.033Z",
+ "updatedAt": "2026-12-09T17:53:57.952Z",
  "title": "Sondaggio automatico - Lunedì prossimo",
  "field": 7,
  "keepers": true,
@@ -191,6 +191,10 @@
   {
    "name": "Carlo Cam.",
    "at": "2026-12-08T12:41:47.581Z"
+  },
+  {
+   "name": "Jonathan",
+   "at": "2026-12-09T17:53:57.762Z"
   }
  ],
  "missing": 0,
