@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-11T16:12:06.686Z",
+ "updatedAt": "2026-12-11T16:18:10.388Z",
  "title": "Sondaggio automatico - Lunedì prossimo",
  "field": 7,
  "keepers": true,
@@ -149,10 +149,6 @@
     "at": "2026-12-08T12:29:00.104Z"
    },
    {
-    "name": "Riccardo Pan.",
-    "at": "2026-12-08T12:29:06.103Z"
-   },
-   {
     "name": "Davide",
     "at": "2026-12-08T12:29:11.407Z"
    },
@@ -175,15 +171,15 @@
    {
     "name": "Stefano",
     "at": "2026-12-08T12:32:42.364Z"
+   },
+   {
+    "name": "Emanuele Mar.",
+    "at": "2026-12-08T12:33:19.655Z"
    }
   ],
   "missing": 0
  },
  "riserve": [
-  {
-   "name": "Emanuele Mar.",
-   "at": "2026-12-08T12:33:19.655Z"
-  },
   {
    "name": "Gabriele",
    "at": "2026-12-08T12:36:07.614Z"
