@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-14T20:19:40.859Z",
+ "updatedAt": "2026-12-14T21:10:20.105Z",
  "title": "Sondaggio automatico - Lunedì prossimo",
  "field": 7,
  "keepers": true,
@@ -103,10 +103,6 @@
    "at": "2026-12-08T12:28:10.577Z"
   },
   {
-   "name": "Gabri",
-   "at": "2026-12-08T12:28:12.782Z"
-  },
-  {
    "name": "Riccardo Lit.",
    "at": "2026-12-08T12:28:12.953Z"
   },
@@ -125,6 +121,10 @@
   {
    "name": "Simone De g.",
    "at": "2026-12-08T12:28:20.257Z"
+  },
+  {
+   "name": "Riccardo Pal.",
+   "at": "2026-12-08T12:28:53.623Z"
   }
  ],
  "second": {
@@ -132,10 +132,6 @@
   "keepers": true,
   "needed": 10,
   "convocati": [
-   {
-    "name": "Riccardo Pal.",
-    "at": "2026-12-08T12:28:53.623Z"
-   },
    {
     "name": "francesco Cap.",
     "at": "2026-12-08T12:29:00.104Z"
@@ -171,16 +167,15 @@
    {
     "name": "Carlo Cam.",
     "at": "2026-12-08T12:41:47.581Z"
+   },
+   {
+    "name": "Jonathan",
+    "at": "2026-12-09T17:53:57.762Z"
    }
   ],
   "missing": 0
  },
- "riserve": [
-  {
-   "name": "Jonathan",
-   "at": "2026-12-09T17:53:57.762Z"
-  }
- ],
+ "riserve": [],
  "missing": 0,
  "lineupAt": "2026-12-14T08:00:00.000Z",
  "lineupSentAt": "2026-12-14T08:00:29.221Z",
