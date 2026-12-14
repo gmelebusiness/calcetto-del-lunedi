@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-14T06:17:04.959Z",
+ "updatedAt": "2026-12-14T08:00:29.873Z",
  "title": "Sondaggio automatico - Lunedì prossimo",
  "field": 7,
  "keepers": true,
@@ -76,7 +76,7 @@
  },
  "week": "2026-12-14",
  "label": "lunedì 14 dicembre",
- "status": "provvisoria",
+ "status": "definitiva",
  "convocati": [
   {
    "name": "Stefano Pre.",
@@ -183,7 +183,7 @@
  ],
  "missing": 0,
  "lineupAt": "2026-12-14T08:00:00.000Z",
- "lineupSentAt": null,
+ "lineupSentAt": "2026-12-14T08:00:29.221Z",
  "startsAt": "2026-12-14T19:00:00.000Z",
  "teams": null
 }
