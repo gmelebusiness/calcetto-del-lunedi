@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-15T18:32:56.930Z",
+ "updatedAt": "2026-12-15T22:43:22.448Z",
  "title": "Sondaggio automatico - Lunedì prossimo",
  "field": 7,
  "keepers": true,
@@ -51,14 +51,19 @@
  ],
  "portieri": {
   "needed": 2,
-  "convocati": [],
+  "convocati": [
+   {
+    "name": "Enrikk⚡️",
+    "at": "2026-12-15T14:05:40.323Z"
+   }
+  ],
   "second": {
    "needed": 2,
    "convocati": [],
    "missing": 2
   },
   "riserve": [],
-  "missing": 2
+  "missing": 1
  },
  "week": "2026-12-21",
  "label": "lunedì 21 dicembre",
