@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-17T04:41:36.949Z",
+ "updatedAt": "2026-12-17T06:31:23.877Z",
  "title": "Sondaggio automatico - Lunedì prossimo",
  "field": 7,
  "keepers": true,
@@ -140,10 +140,6 @@
     "at": "2026-12-15T12:28:22.126Z"
    },
    {
-    "name": "Andrea",
-    "at": "2026-12-15T12:28:24.329Z"
-   },
-   {
     "name": "andreapelleg",
     "at": "2026-12-15T12:28:34.689Z"
    },
@@ -162,15 +158,15 @@
    {
     "name": "Emanuele Sbi.",
     "at": "2026-12-15T12:30:35.324Z"
+   },
+   {
+    "name": "francesco Ant.",
+    "at": "2026-12-15T12:32:21.184Z"
    }
   ],
   "missing": 0
  },
  "riserve": [
-  {
-   "name": "francesco Ant.",
-   "at": "2026-12-15T12:32:21.184Z"
-  },
   {
    "name": "Gabriele",
    "at": "2026-12-15T12:34:26.002Z"
