@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-20T16:31:49.892Z",
+ "updatedAt": "2026-12-20T20:08:24.746Z",
  "title": "Sondaggio automatico - Lunedì prossimo",
  "field": 7,
  "keepers": true,
@@ -114,12 +114,12 @@
    "at": "2026-12-15T12:28:13.570Z"
   },
   {
-   "name": "Riccardo Pan.",
-   "at": "2026-12-15T12:28:13.697Z"
-  },
-  {
    "name": "Federico",
    "at": "2026-12-15T12:28:13.733Z"
+  },
+  {
+   "name": "Carlo Cam.",
+   "at": "2026-12-15T12:28:19.261Z"
   }
  ],
  "second": {
@@ -127,10 +127,6 @@
   "keepers": false,
   "needed": 12,
   "convocati": [
-   {
-    "name": "Carlo Cam.",
-    "at": "2026-12-15T12:28:19.261Z"
-   },
    {
     "name": "francesco Cap.",
     "at": "2026-12-15T12:28:22.035Z"
@@ -176,7 +172,7 @@
     "at": "2026-12-15T22:51:31.602Z"
    }
   ],
-  "missing": 0
+  "missing": 1
  },
  "riserve": [],
  "missing": 0,
