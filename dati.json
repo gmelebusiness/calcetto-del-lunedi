@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-20T16:28:28.335Z",
+ "updatedAt": "2026-12-20T16:31:49.892Z",
  "title": "Sondaggio automatico - Lunedì prossimo",
  "field": 7,
  "keepers": true,
@@ -132,10 +132,6 @@
     "at": "2026-12-15T12:28:19.261Z"
    },
    {
-    "name": "Emanuele Mar.",
-    "at": "2026-12-15T12:28:21.506Z"
-   },
-   {
     "name": "francesco Cap.",
     "at": "2026-12-15T12:28:22.035Z"
    },
@@ -174,16 +170,15 @@
    {
     "name": "Giulio",
     "at": "2026-12-15T15:32:06.350Z"
+   },
+   {
+    "name": "Renato",
+    "at": "2026-12-15T22:51:31.602Z"
    }
   ],
   "missing": 0
  },
- "riserve": [
-  {
-   "name": "Renato",
-   "at": "2026-12-15T22:51:31.602Z"
-  }
- ],
+ "riserve": [],
  "missing": 0,
  "lineupAt": "2026-12-21T08:00:00.000Z",
  "lineupSentAt": null,
