@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-21T12:54:17.125Z",
+ "updatedAt": "2026-12-21T23:00:10.672Z",
  "title": "Sondaggio automatico - Lunedì prossimo",
  "field": 7,
  "keepers": true,
@@ -49,115 +49,22 @@
    ]
   }
  ],
- "portieri": {
-  "needed": 2,
-  "convocati": [
-   {
-    "name": "Enrikk⚡️",
-    "at": "2026-12-15T14:05:40.323Z"
-   },
-   {
-    "name": "Marcolinoildj😋",
-    "at": "2026-12-16T17:39:02.544Z"
-   }
-  ],
-  "second": {
-   "needed": 0,
-   "convocati": [],
-   "missing": 0
-  },
-  "riserve": [],
-  "missing": 0
- },
- "week": "2026-12-21",
- "label": "lunedì 21 dicembre",
- "status": "definitiva",
- "convocati": [
-  {
-   "name": "Stefano Pre.",
-   "at": "2026-12-15T12:28:12.621Z"
-  },
-  {
-   "name": "Emanuele🫨",
-   "at": "2026-12-15T12:28:12.636Z"
-  },
-  {
-   "name": "Riccardo Lit.",
-   "at": "2026-12-15T12:28:12.783Z"
-  },
-  {
-   "name": "Matteo🏂",
-   "at": "2026-12-15T12:28:12.973Z"
-  },
-  {
-   "name": "Nicoló",
-   "at": "2026-12-15T12:28:13.230Z"
-  },
-  {
-   "name": "Davide",
-   "at": "2026-12-15T12:28:13.291Z"
-  },
-  {
-   "name": "Lopo",
-   "at": "2026-12-15T12:28:13.389Z"
-  },
-  {
-   "name": "Federico",
-   "at": "2026-12-15T12:28:13.733Z"
-  },
-  {
-   "name": "Carlo Cam.",
-   "at": "2026-12-15T12:28:19.261Z"
-  },
-  {
-   "name": "francesco Cap.",
-   "at": "2026-12-15T12:28:22.035Z"
-  },
-  {
-   "name": "SBR_Impianti",
-   "at": "2026-12-15T12:28:22.126Z"
-  },
-  {
-   "name": "andreapelleg",
-   "at": "2026-12-15T12:28:34.689Z"
-  }
- ],
+ "portieri": null,
+ "week": null,
+ "label": null,
+ "status": "nessuna",
+ "convocati": [],
  "second": {
   "field": 6,
   "keepers": false,
   "needed": 12,
-  "convocati": [
-   {
-    "name": "Jonathan Cai.",
-    "at": "2026-12-15T12:28:41.434Z"
-   },
-   {
-    "name": "Speedy",
-    "at": "2026-12-15T12:29:38.648Z"
-   },
-   {
-    "name": "Stefano",
-    "at": "2026-12-15T12:29:46.955Z"
-   },
-   {
-    "name": "Emanuele Sbi.",
-    "at": "2026-12-15T12:30:35.324Z"
-   },
-   {
-    "name": "Gabriele",
-    "at": "2026-12-15T12:34:26.002Z"
-   },
-   {
-    "name": "Giulio",
-    "at": "2026-12-15T15:32:06.350Z"
-   }
-  ],
-  "missing": 6
+  "convocati": [],
+  "missing": 0
  },
  "riserve": [],
  "missing": 0,
- "lineupAt": "2026-12-21T08:00:00.000Z",
- "lineupSentAt": "2026-12-21T11:40:23.568Z",
- "startsAt": "2026-12-21T19:00:00.000Z",
+ "lineupAt": null,
+ "lineupSentAt": null,
+ "startsAt": null,
  "teams": null
 }
