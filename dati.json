@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-20T23:06:44.252Z",
+ "updatedAt": "2026-12-21T07:35:21.833Z",
  "title": "Sondaggio automatico - Lunedì prossimo",
  "field": 7,
  "keepers": true,
@@ -152,10 +152,6 @@
     "at": "2026-12-15T12:30:35.324Z"
    },
    {
-    "name": "francesco Ant.",
-    "at": "2026-12-15T12:32:21.184Z"
-   },
-   {
     "name": "Gabriele",
     "at": "2026-12-15T12:34:26.002Z"
    },
@@ -164,7 +160,7 @@
     "at": "2026-12-15T15:32:06.350Z"
    }
   ],
-  "missing": 3
+  "missing": 4
  },
  "riserve": [],
  "missing": 0,
