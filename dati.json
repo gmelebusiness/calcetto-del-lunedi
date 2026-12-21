@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-21T11:40:24.514Z",
+ "updatedAt": "2026-12-21T12:54:17.125Z",
  "title": "Sondaggio automatico - Lunedì prossimo",
  "field": 7,
  "keepers": true,
@@ -78,10 +78,6 @@
    "at": "2026-12-15T12:28:12.621Z"
   },
   {
-   "name": "Lele",
-   "at": "2026-12-15T12:28:12.628Z"
-  },
-  {
    "name": "Emanuele🫨",
    "at": "2026-12-15T12:28:12.636Z"
   },
@@ -120,6 +116,10 @@
   {
    "name": "SBR_Impianti",
    "at": "2026-12-15T12:28:22.126Z"
+  },
+  {
+   "name": "andreapelleg",
+   "at": "2026-12-15T12:28:34.689Z"
   }
  ],
  "second": {
@@ -127,10 +127,6 @@
   "keepers": false,
   "needed": 12,
   "convocati": [
-   {
-    "name": "andreapelleg",
-    "at": "2026-12-15T12:28:34.689Z"
-   },
    {
     "name": "Jonathan Cai.",
     "at": "2026-12-15T12:28:41.434Z"
@@ -156,7 +152,7 @@
     "at": "2026-12-15T15:32:06.350Z"
    }
   ],
-  "missing": 5
+  "missing": 6
  },
  "riserve": [],
  "missing": 0,
